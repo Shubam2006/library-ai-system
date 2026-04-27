@@ -1,1 +1,6 @@
 .env
+library.db
+logs/
+data/
+__pycache__/
+*.pyc
